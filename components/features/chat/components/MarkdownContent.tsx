@@ -65,7 +65,7 @@ interface MarkdownContentProps {
   renderTextWithCitations?: (text: string) => React.ReactNode
 }
 
-export default function MarkdownContent({
+function MarkdownContent({
   content,
   renderTextWithCitations,
 }: MarkdownContentProps) {

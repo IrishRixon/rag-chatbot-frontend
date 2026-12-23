@@ -8,8 +8,8 @@ import {
   TooltipContent,
   TooltipTrigger,
 } from "@/components/ui/tooltip"
-// import { CHAT_CONFIG } from "@/features/chat/config"
-// import ThemeToggle from "@/features/chat/components/ThemeToggle"
+import { CHAT_CONFIG } from "@/features/chat/config"
+import ThemeToggle from "./ThemeToggle"
 
 interface ChatHeaderProps {
   onNewChat: () => void
@@ -50,20 +50,22 @@ export default function ChatHeader({
 
       <div className="flex shrink-0 items-center gap-1.5">
         <Tooltip>
-          <TooltipTrigger asChild>
-            <Button
-              type="button"
-              variant="outline"
-              size="sm"
-              onClick={onNewChat}
-              disabled={!hasMessages}
-              aria-label="New chat"
-              className="max-sm:size-8 max-sm:px-0 max-sm:pointer-coarse:size-11"
-            >
-              <SquarePen className="size-4" aria-hidden="true" />
-              <span className="hidden sm:inline">New chat</span>
-            </Button>
-          </TooltipTrigger>
+          <TooltipTrigger
+            render={
+              <Button
+                type="button"
+                variant="outline"
+                size="sm"
+                onClick={onNewChat}
+                disabled={!hasMessages}
+                aria-label="New chat"
+                className="max-sm:size-8 max-sm:px-0 max-sm:pointer-coarse:size-11"
+              >
+                <SquarePen className="size-4" aria-hidden="true" />
+                <span className="hidden sm:inline">New chat</span>
+              </Button>
+            }
+          />
           <TooltipContent side="bottom">Start a new conversation</TooltipContent>
         </Tooltip>
 

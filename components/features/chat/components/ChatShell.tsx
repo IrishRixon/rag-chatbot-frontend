@@ -45,7 +45,7 @@ export default function ChatShell() {
   const handleSelectSource = useCallback(() => {}, [])
 
   return (
-    <TooltipProvider delayDuration={300}>
+    <TooltipProvider delay={300}>
       <div className="flex h-screen h-dvh w-full flex-col overflow-hidden bg-background text-foreground">
         <ChatHeader onNewChat={handleNewChat} hasMessages={messages.length > 0} />
         <div className="flex min-h-0 flex-1 overflow-hidden">

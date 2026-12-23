@@ -13,6 +13,12 @@
       "skillPath": "skills/ai-sdk/SKILL.md",
       "computedHash": "0029f430da188dbd88a1633900166b79af72583c2c09432038cc56b4dc495fd2"
     },
+    "shadcn": {
+      "source": "shadcn/ui",
+      "sourceType": "github",
+      "skillPath": "skills/shadcn/SKILL.md",
+      "computedHash": "9ee4741b419baa8f193a0d8c32fe5bb14ddd7ef9ed65505f9c5f11eae2ea0e9a"
+    },
     "streamdown": {
       "source": "vercel/streamdown",
       "sourceType": "github",

@@ -21,22 +21,26 @@ export default function ThemeToggle() {
   return (
     <DropdownMenu>
       <Tooltip>
-        <TooltipTrigger asChild>
-          <DropdownMenuTrigger asChild>
-            <Button
-              type="button"
-              variant="ghost"
-              size="icon"
-              aria-label="Change color theme"
-            >
-              {resolvedTheme === "dark" ? (
-                <Moon className="size-4" aria-hidden="true" />
-              ) : (
-                <Sun className="size-4" aria-hidden="true" />
-              )}
-            </Button>
-          </DropdownMenuTrigger>
-        </TooltipTrigger>
+        <TooltipTrigger
+          render={
+            <DropdownMenuTrigger
+              render={
+                <Button
+                  type="button"
+                  variant="ghost"
+                  size="icon"
+                  aria-label="Change color theme"
+                >
+                  {resolvedTheme === "dark" ? (
+                    <Moon className="size-4" aria-hidden="true" />
+                  ) : (
+                    <Sun className="size-4" aria-hidden="true" />
+                  )}
+                </Button>
+              }
+            />
+          }
+        />
         <TooltipContent side="bottom">Theme</TooltipContent>
       </Tooltip>
       <DropdownMenuContent align="end">

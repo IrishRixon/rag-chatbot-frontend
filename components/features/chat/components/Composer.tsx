@@ -99,34 +99,38 @@ export default function Composer({
             <InputGroupAddon align="inline-end" className="self-end pb-1 pr-1">
               {isGenerating ? (
                 <Tooltip>
-                  <TooltipTrigger asChild>
-                    <InputGroupButton
-                      type="button"
-                      variant="destructive"
-                      size="icon-sm"
-                      onClick={onStop}
-                      aria-label="Stop generating"
-                      className="rounded-lg"
-                    >
-                      <Square className="size-3.5 fill-current" aria-hidden="true" />
-                    </InputGroupButton>
-                  </TooltipTrigger>
+                  <TooltipTrigger
+                    render={
+                      <InputGroupButton
+                        type="button"
+                        variant="destructive"
+                        size="icon-sm"
+                        onClick={onStop}
+                        aria-label="Stop generating"
+                        className="rounded-lg"
+                      >
+                        <Square className="size-3.5 fill-current" aria-hidden="true" />
+                      </InputGroupButton>
+                    }
+                  />
                   <TooltipContent side="top">Stop generating</TooltipContent>
                 </Tooltip>
               ) : (
                 <Tooltip>
-                  <TooltipTrigger asChild>
-                    <InputGroupButton
-                      type="submit"
-                      variant="default"
-                      size="icon-sm"
-                      disabled={!canSend}
-                      aria-label="Send message"
-                      className="rounded-lg"
-                    >
-                      <ArrowUp className="size-4" aria-hidden="true" />
-                    </InputGroupButton>
-                  </TooltipTrigger>
+                  <TooltipTrigger
+                    render={
+                      <InputGroupButton
+                        type="submit"
+                        variant="default"
+                        size="icon-sm"
+                        disabled={!canSend}
+                        aria-label="Send message"
+                        className="rounded-lg"
+                      >
+                        <ArrowUp className="size-4" aria-hidden="true" />
+                      </InputGroupButton>
+                    }
+                  />
                   <TooltipContent side="top">Send message</TooltipContent>
                 </Tooltip>
               )}
